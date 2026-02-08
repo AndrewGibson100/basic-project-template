@@ -1,0 +1,2 @@
+-- Initial migration placeholder
+-- Add your first table creation here
